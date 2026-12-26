@@ -1,0 +1,12 @@
+settings.xml
+original-colors.xml
+*.log
+*.tmp
+*.bak
+*.pdb
+.vs/
+bin/
+obj/
+diagnostics.txt
+startup.txt
+self-test.txt
